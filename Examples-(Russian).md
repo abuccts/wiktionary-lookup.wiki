@@ -46,6 +46,6 @@ Create an instance of `Wiktionary` class first and __set `lang` parameter to `"R
 To get a short list of phonemes only, set `phoneme_only` parameter to `True`,
 ```py
 >>> word_phoneme = wikidict.lookup("индекс", phoneme_only=True)
->>> pprint(word)
+>>> pprint(word_phoneme)
 {'IPA': ['[ˈindɨks]']}
 ```
