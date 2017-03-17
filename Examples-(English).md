@@ -1,13 +1,14 @@
 Examples for English Words
-------------------------------
+--------------------------
 
+Create an instance of `Wiktionary` class first and __set `lang` parameter to `"English"`__ ,
 ```py
 >>> from pprint import pprint
 >>> from pywiktionary import Wiktionary
 >>> wikidict = Wiktionary(lang="English", CMUBET=True)
 ```
 
-* [read](https://en.wiktionary.org/wiki/read)
+* [read](https://en.wiktionary.org/wiki/read#English)
 ```py
 >>> word = wikidict.lookup("read")
 >>> pprint(word)
@@ -29,7 +30,7 @@ Examples for English Words
                                           'en')}]}}
 ```
 
-* [add](https://en.wiktionary.org/wiki/add)
+* [add](https://en.wiktionary.org/wiki/add#English)
 ```py
 >>> word = wikidict.lookup("add")
 >>> pprint(word)
@@ -40,7 +41,7 @@ Examples for English Words
                                           'en')}]}}
 ```
 
-* [fin](https://en.wiktionary.org/wiki/fin)
+* [fin](https://en.wiktionary.org/wiki/fin#English)
 ```py
 >>> word = wikidict.lookup("fin")
 >>> pprint(word)
@@ -54,7 +55,7 @@ Examples for English Words
                                           'en')}]}}
 ```
 
-* [present](https://en.wiktionary.org/wiki/present)
+* [present](https://en.wiktionary.org/wiki/present#English)
 ```py
 >>> word = wikidict.lookup("present")
 >>> pprint(word)
@@ -86,7 +87,3 @@ To get a short list of phonemes only, set `phoneme_only` parameter to `True`,
 {'CMUBET': ['P R Z EH N T .', 'P R Z EH N T .', 'P R EH Z N T .'],
  'IPA': ['/pɹɪˈzɛnt/', '/pɹəˈzɛnt/', '/ˈpɹɛzənt/']}
 ```
-
-
-
-
