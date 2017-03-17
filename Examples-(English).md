@@ -84,6 +84,6 @@ To get a short list of phonemes only, set `phoneme_only` parameter to `True`,
 ```py
 >>> word_phoneme = wikidict.lookup("present", phoneme_only=True)
 >>> pprint(word)
-{'CMUBET': ['P R Z EH N T .', 'P R Z EH N T .', 'P R EH Z N T .'],
- 'IPA': ['/pɹɪˈzɛnt/', '/pɹəˈzɛnt/', '/ˈpɹɛzənt/']}
+{'CMUBET': ['P R EH Z N T .', 'P R Z EH N T .', 'P R Z EH N T .'],
+ 'IPA': ['/ˈpɹɛzənt/', '/pɹɪˈzɛnt/', '/pɹəˈzɛnt/']}
 ```
