@@ -83,7 +83,7 @@ Create an instance of `Wiktionary` class first and __set `lang` parameter to `"E
 To get a short list of phonemes only, set `phoneme_only` parameter to `True`,
 ```py
 >>> word_phoneme = wikidict.lookup("present", phoneme_only=True)
->>> pprint(word)
+>>> pprint(word_phoneme)
 {'CMUBET': ['P R EH Z N T .', 'P R Z EH N T .', 'P R Z EH N T .'],
  'IPA': ['/ˈpɹɛzənt/', '/pɹɪˈzɛnt/', '/pɹəˈzɛnt/']}
 ```
