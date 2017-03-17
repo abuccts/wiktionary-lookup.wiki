@@ -40,6 +40,6 @@ Create an instance of `Wiktionary` class first and __set `lang` parameter to `"G
 To get a short list of phonemes only, set `phoneme_only` parameter to `True`,
 ```py
 >>> word_phoneme = wikidict.lookup("mäßig", phoneme_only=True)
->>> pprint(word)
+>>> pprint(word_phoneme)
 {'IPA': ['/ˈmɛːsɪç/', '/ˈmeːsɪç/', '/ˈmɛːsɪk/', '/ˈmeːsɪk/']}
 ```
